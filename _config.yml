@@ -1,0 +1,22 @@
+remote_theme: "mmistakes/minimal-mistakes@4.28.0"
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+# Site Settings
+title: "Fulfilment's Portfolio"
+name: "Fulfilment"
+description: "Electrical and Electronics Engineering Student at UNILAG"
+url: "https://fulfilment99.github.io" # Replace with your GitHub URL
+baseurl: "/github-portfolio"         # This must match your repo name
+
+# Author Sidebar
+author:
+  name     : "Fulfilment"
+  avatar   : "/assets/images/bio-photo.jpg" # You'll add this later
+  bio      : "CPE Student | UI/UX Designer | Hardware Enthusiast"
+  location : "Lagos, Nigeria"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/fulfilment99"
